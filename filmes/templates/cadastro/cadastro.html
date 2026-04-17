@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    {% load static %}
+
+    <link rel="stylesheet" href="{% static 'filmes/css/style.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <form action="" method="POST">
+            <h1><i>Cadastro de Filmes</i></h1><br><br>
+            {% csrf_token %}
+
+            <label for="filme">Nome do filme:</label><br>
+            <input placeholder="Nome do filme..." type="text" name="filme" id="filme" required><br>
+
+            <label for="genero">Gênero do filme:</label><br>
+            <input placeholder="Gênero do filme..." type="text" name="genero" id="genero" required><br>
+
+            <label for="lancamento">Ano de lançamento:</label><br>
+            <input placeholder="Ano do lançamento..." type="text" name="lancamento" id="lancamento" required><br>
+
+            <label for="descricao">Descrição do filme:</label><br>
+            <textarea placeholder="Descrição do filme..." name="descricao" id="descricao" required></textarea><br>
+            <button type="submit">Cadastrar</button>
+        </form>
+    </div>
+    
+</body>
+</html>
